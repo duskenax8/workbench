@@ -1,0 +1,5 @@
+# duskenax8/workbench
+*.db
+*.sqlite
+.direnv/
+build/
